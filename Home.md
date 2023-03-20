@@ -1,3 +1,3 @@
 Welcome to the BayWynRepo wiki!
 
-This wiki is to describe the prototype program used for Bay Wyn Couriers.
+The wiki be divided into sections to allow ease of access to the program as well as instructions on how to use it.
